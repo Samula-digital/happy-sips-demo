@@ -572,7 +572,7 @@ function totals(){
 function buildNav(){
   const html = nav.map(([id,label])=>`<button data-tab="${id}" onclick="show('${id}')" class="${id==='dashboard'?'active':''}">${label}</button>`).join('');
   document.getElementById('sideNav').innerHTML = html + '<div class="smallnote">Data saves automatically in this browser using local storage.</div><button class="btn light" style="width:100%;margin-top:10px" onclick="logoutDemo()">Log out</button>';
-  document.getElementById('mobileNav').innerHTML = html;
+  document.getElementById('mobileNav').innerHTML = html + '<button class="btn light" style="min-width:88px;padding:10px 14px" onclick="logoutDemo()">Log out</button>';
 }
 function show(id){
   document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
